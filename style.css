@@ -1,0 +1,52 @@
+/* СТИЛЬ ДЛЯ ТВОЕГО ИМЕНИ */
+.user-signature {
+    position: fixed;
+    bottom: 20px;
+    left: 30px;
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: var(--primary);
+    font-weight: 900;
+    text-transform: uppercase;
+    z-index: 100;
+    opacity: 0.6;
+    transition: 0.3s;
+    text-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+}
+
+.user-signature:hover {
+    opacity: 1;
+    letter-spacing: 5px;
+    text-shadow: 0 0 20px var(--primary);
+}
+
+/* Анимация пульсации для заголовка */
+.owner-name {
+    color: var(--primary);
+    text-shadow: 0 0 15px var(--primary);
+    font-style: italic;
+}
+/* Максимально плавная анимация для контента */
+#m-wrap {
+    position: relative;
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1); /* Тягучий переход */
+    will-change: transform, opacity, filter;
+}
+
+/* Состояние при переключении (скрытое) */
+.fade-out {
+    opacity: 0 !important;
+    filter: blur(20px) grayscale(1); /* Мягкое размытие */
+    transform: scale(1.05); /* Легкое приближение */
+}
+
+/* Стиль текста цитаты */
+.quote-text {
+    font-size: 3.5rem;
+    font-weight: 900;
+    text-align: center;
+    max-width: 1000px;
+    line-height: 1.2;
+    color: #fff;
+    transition: color 0.5s ease;
+}
